@@ -13,8 +13,10 @@ A todo list app built for [The Odin Project](https://www.theodinproject.com/less
 npm install
 npm run dev      # dev server at http://localhost:8080
 npm run build    # production build into dist/
-npm run deploy   # push dist/ to the gh-pages branch
+npm run deploy   # build, then publish dist/ to the gh-pages branch
 ```
+
+`dist/` is not tracked on `main`; the [gh-pages](https://www.npmjs.com/package/gh-pages) package publishes it straight to the `gh-pages` branch.
 
 ## Structure
 
